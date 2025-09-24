@@ -17,7 +17,5 @@ public class Principal3 {
         for (Funcionario f: funcionarios) {
             System.out.println(f.exibir());
         }
-
-
     }
 }
